@@ -102,6 +102,26 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Inception Agentic Access](https://apis.io/agentic-access/inception/inception-agentic-access/)
 
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [ChatCompletionChunk](https://apis.io/schemas/inception/inception-chat-completion-chunk/)
+- [ChatCompletionRequest](https://apis.io/schemas/inception/inception-chat-completion-request/)
+- [ChatCompletionResponse](https://apis.io/schemas/inception/inception-chat-completion-response/)
+- [EditCompletionRequest](https://apis.io/schemas/inception/inception-edit-completion-request/)
+- [EditCompletionResponse](https://apis.io/schemas/inception/inception-edit-completion-response/)
+- [FIMCompletionRequest](https://apis.io/schemas/inception/inception-fimcompletion-request/)
+- [FIMCompletionResponse](https://apis.io/schemas/inception/inception-fimcompletion-response/)
+- [ModelsResponse](https://apis.io/schemas/inception/inception-models-response/)
+- [TextCompletionChunk](https://apis.io/schemas/inception/inception-text-completion-chunk/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Inception Context](https://apis.io/jsonld/inception/inception-context/)
+
 #### Collections (4)
 
 Postman and Open Collection request collections.
@@ -111,11 +131,18 @@ Postman and Open Collection request collections.
 - [Inception Chat FIM API](https://apis.io/collections/inception/open-inception-fim-api/)
 - [Inception Chat Models API](https://apis.io/collections/inception/open-inception-models-api/)
 
-#### Overlays (1)
+#### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Inception Models Api Certification Overlay](https://apis.io/overlays/inception/inception-models-api-certification-overlay/)
 - [Inception Openapi Overlay](https://apis.io/overlays/inception/inception-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Inception API Rules](https://apis.io/rules/inception/inception-rules/)
 
 #### Security (2)
 
@@ -154,24 +181,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Sign up](https://platform.inceptionlabs.ai/auth/login)
 - [Support](https://docs.inceptionlabs.ai/support/support)
 - [Blog](https://www.inceptionlabs.ai/blog)
+- [Trust centre](https://trust.inceptionlabs.ai/)
 - [Terms of service](https://docs.inceptionlabs.ai/support/tou)
 - [Privacy policy](https://docs.inceptionlabs.ai/support/privacy)
 - [GitHub](https://github.com/inception-ai-inc)
+- [Status](https://status.inceptionlabs.ai/)
 
 ## API Evangelist rating
 
-**Kin Score 47.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 55.7 |
-| Contract governance | 4.5 |
-| Operational transparency | 2.6 |
+| Contract quality | 69.6 |
+| Contract governance | 18.2 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 69.7 |
+| Access clarity | 71.3 |
 
-**Agent readiness 31.8** — agent-ready
+**Agent readiness 31.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -196,8 +225,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — AI & Biometrics
+**Regulatory alignment 17.3** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/inception/](https://apis.io/providers/inception/).
 
