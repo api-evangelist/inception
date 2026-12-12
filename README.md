@@ -72,11 +72,12 @@ Inception Labs builds diffusion-based large language models (dLLMs) branded Merc
 
 Everything profiled for Inception is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/inception/](https://apis.io/providers/inception/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (5)
 
 - [Inception Edit API](https://apis.io/apis/inception/inception-edit-api/) — Code edit completion endpoints.
 - [Inception FIM API](https://apis.io/apis/inception/inception-fim-api/) — Fill-in-the-middle code completion endpoints.
 - [Inception Models API](https://apis.io/apis/inception/inception-models-api/) — List available models.
+- [Inception Decisions API](https://apis.io/apis/inception/inception-decisions-api/) — Structured decisions with Mercury Decide.
 - [Inception Chat Completions API](https://apis.io/apis/inception/inception-chat-completions-api/) — Chat completion endpoints (OpenAI-compatible).
 
 ### Published properties
