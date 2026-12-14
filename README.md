@@ -103,13 +103,15 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Inception Agentic Access](https://apis.io/agentic-access/inception/inception-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
 - [ChatCompletionChunk](https://apis.io/schemas/inception/inception-chat-completion-chunk/)
 - [ChatCompletionRequest](https://apis.io/schemas/inception/inception-chat-completion-request/)
 - [ChatCompletionResponse](https://apis.io/schemas/inception/inception-chat-completion-response/)
+- [DecisionRequest](https://apis.io/schemas/inception/inception-decision-request/)
+- [DecisionResponse](https://apis.io/schemas/inception/inception-decision-response/)
 - [EditCompletionRequest](https://apis.io/schemas/inception/inception-edit-completion-request/)
 - [EditCompletionResponse](https://apis.io/schemas/inception/inception-edit-completion-response/)
 - [FIMCompletionRequest](https://apis.io/schemas/inception/inception-fimcompletion-request/)
